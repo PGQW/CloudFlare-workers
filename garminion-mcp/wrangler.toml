@@ -1,0 +1,15 @@
+name = "garminion-mcp"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+[vars]
+# Comma-separated Connect IQ product ids to target by default.
+TARGET_DEVICES = "enduro4"
+# Set to "true" only if your MCP client can't send an Authorization header
+# (e.g. claude.ai custom connectors). The password then travels in the URL.
+ALLOW_QUERY_TOKEN = "false"
+# BUILD_BACKEND_URL = "https://build.example.com/build"
+
+# Secrets (never put these in this file):
+#   npx wrangler secret put MCP_PASSWORD
+#   npx wrangler secret put BUILD_BACKEND_TOKEN   (only once a build backend exists)

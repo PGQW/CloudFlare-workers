@@ -1,0 +1,5 @@
+node_modules/
+.dev.vars
+.wrangler/
+build-service/start.sh
+build-service/builds/
